@@ -36,8 +36,8 @@ A FastAPI-based backend data pipeline that fetches SEC 13F filings from the SEC 
 ```bash
 sec-13f-pipeline/
 │
-├── sec_api.py
-├── run_pipeline.py
+├── api.py
+├── ingest.py
 ├── db.py
 ├── models.py
 ├── sec_fetcher.py
