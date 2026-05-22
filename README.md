@@ -115,7 +115,7 @@ python create_tables.py
 # Run Data Ingestion Pipeline
 
 ```bash
-python run_pipeline.py
+python ingest.py
 ```
 
 This pipeline:
@@ -130,7 +130,7 @@ This pipeline:
 # Run FastAPI Server
 
 ```bash
-uvicorn sec_api:app --reload
+uvicorn api:app --reload
 ```
 
 ---
@@ -200,10 +200,5 @@ PostgreSQL is required for storing holdings data.
 }
 
 ---
-
-# Author
-
-Pooja
-
 ```
 ```
